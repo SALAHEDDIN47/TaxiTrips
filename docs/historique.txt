@@ -1,0 +1,40 @@
+*   1b85d2e (HEAD -> feature/docs-historique, origin/develop, origin/HEAD, develop) Merge pull request #11 from SALAHEDDIN47/release/1.0.0
+|\  
+| | *   bb21a82 (tag: v1.0.1, origin/main, main) Merge pull request #10 from SALAHEDDIN47/release/1.0.0
+| | |\  
+| | |/  
+| |/|   
+| * | a160aaa (origin/release/1.0.0, release/1.0.0) chore(release): prepare 1.0.0
+| * |   d936ba8 Merge branch 'develop' of https://github.com/SALAHEDDIN47/TaxiTrips into develop
+| |\ \  
+| |/ /  
+|/| /   
+| |/    
+* |   3cc6bdd Merge pull request #7 from SALAHEDDIN47/feature/trip-stats
+|\ \  
+| * \   4565d76 Merge branch 'develop' into feature/trip-stats
+| |\ \  
+| |/ /  
+|/| |   
+* | |   8737d6f Merge pull request #9 from SALAHEDDIN47/feature/charts
+|\ \ \  
+| * | | 81e6ca0 test(charts): verify chart image generation
+| * | | bb15fd0 feat(charts): add distance and hourly trip visualizations
+|/ / /  
+| * | f42bef0 test(stats): add unit test for trip stats
+| * | adff8a4 feat(stats): implement basic trip statistics calculation
+|/ /  
+* |   881ed53 Merge pull request #5 from SALAHEDDIN47/feature/parquet-ingest
+|\ \  
+| * | 1bc2922 test(ingest): add unit test for column restriction
+| * | 14e81a4 feat(ingest): add optimized parquet reader and configuration constants
+|/ /  
+| *   1ca5de0 Merge pull request #2 from SALAHEDDIN47/develop
+| |\  
+| |/  
+|/|   
+* | 488696d initializing the project venv
+* | b42e6cb chore: add project configuration, CI and documentation templates
+* | 150eb9e chore: setup project architecture and gitignore
+|/  
+* 51b5e0e project initialisation
