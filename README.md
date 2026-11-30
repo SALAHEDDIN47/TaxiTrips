@@ -9,6 +9,7 @@ feature/trip-stats
 - **Trip Stats** : Hamid Oumar Saleh (Calcul des métriques de base des trajets)
 
 - **Charts** : Ahmed (Visualisations graphiques avec Matplotlib)
+- **Quality** : rapport des valeurs manquantes par colonne (`check_missing_values`)
 develop
 
 ## 📦 Installation
